@@ -1,0 +1,62 @@
+.text{
+    color: darkred;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 900;
+}
+
+.text2{
+    color: black;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.class1{
+    width: 100%;
+    height: 1400px;
+    background-color: rgb(212, 175, 175);
+}
+.text3{
+    color: black;
+    text-align: left;
+    font-size: 29px;
+    font-weight: 900; 
+    margin-left: 70px;
+}
+
+.text4{
+    color: black;
+    text-align: center;
+    font-size: 29px;
+    font-weight: 900; 
+
+}
+
+.text5{
+    color: black;
+    text-align: right;
+    font-size: 29px;
+    font-weight: 900; 
+    margin-right: 70px;
+}
+
+.img1{
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+}
+
+.title_card{
+    color: black;
+    text-align:left;
+    font-size: 22px;
+    font-weight: 900;
+}
+
+.description_card{
+    color: black;
+    text-align:left;
+    font-size: 19px;
+    font-weight: 900;
+}
